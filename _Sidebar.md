@@ -16,6 +16,7 @@
 
 - [디자인](https://www.figma.com/file/LitV4Pk6GKCvlZ79LK9gYK/web06-UI-%2F-UX?node-id=0%3A1)
 - [백로그](https://docs.google.com/spreadsheets/d/1zkaadTCgS84wkg1UKc_VOk76dwwiniVcjUOhy0LHzlo/edit#gid=0)
+- [C4 다이어그램](https://www.figma.com/file/LitV4Pk6GKCvlZ79LK9gYK/web06-UI-%2F-UX?node-id=37%3A2)
 - [기술 스택](https://github.com/boostcampwm-2021/web06-booslack/wiki/Setting#-setting)
 
 ## 🔥 Issues
