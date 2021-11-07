@@ -10,3 +10,6 @@
 ## 기술 공유
 11/05
 [아토믹 디자인 패턴.pdf](https://github.com/boostcampwm-2021/web06-booslack/files/7485903/default.pdf)
+
+11/07
+[2주차 회고](https://blog.naver.com/ycp998/222561500999)
