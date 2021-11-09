@@ -4,11 +4,11 @@
 
 * Frontend
 
-`react`, `typescript`
+`react`, `typescript`, `recoil`
 
 * Backend
 
-`express`, `typescript`
+`express`, `typescript`, `typeorm`
 
 * Devops
 
@@ -16,6 +16,7 @@
 
 * `es6` 로 통일한다.
 * `프론트엔드` 파트는 `FP 프로그래밍` 을 지향한다.
+* `프론트엔트` 파트는 atomic design pattern을 적용한다.
 
 ## ⚙ 디자인 
 
