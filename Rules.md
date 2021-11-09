@@ -43,7 +43,7 @@
  
 ### 🐱‍🏍 import 순서
 
-##### 🔗 FRONTEND
+##### 🏃‍♀ FRONTEND
 
 ```
 1. 리액트 관련 import

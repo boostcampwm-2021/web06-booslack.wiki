@@ -10,14 +10,19 @@
 
 ## 🏃‍♀️ Records
 
-- [회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [1주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [3주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## ⚙ Setting
 
+- [기술 스택](https://github.com/boostcampwm-2021/web06-booslack/wiki/Setting#-setting)
 - [디자인](https://www.figma.com/file/LitV4Pk6GKCvlZ79LK9gYK/web06-UI-%2F-UX?node-id=0%3A1)
 - [백로그](https://docs.google.com/spreadsheets/d/1zkaadTCgS84wkg1UKc_VOk76dwwiniVcjUOhy0LHzlo/edit#gid=0)
 - [C4 다이어그램](https://www.figma.com/file/LitV4Pk6GKCvlZ79LK9gYK/web06-UI-%2F-UX?node-id=37%3A2)
-- [기술 스택](https://github.com/boostcampwm-2021/web06-booslack/wiki/Setting#-setting)
+- [ERD](https://github.com/boostcampwm-2021/web06-booslack/wiki/Setting#-datebase-erd)
+- [API](https://github.com/boostcampwm-2021/web06-booslack/wiki/Setting#-api-%EB%AA%85%EC%84%B8)
+- [폴더 구조](https://github.com/boostcampwm-2021/web06-booslack/wiki/Setting#-%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 
 ## 🔥 Issues
 
