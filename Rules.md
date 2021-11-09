@@ -43,14 +43,12 @@
  
 ### 🐱‍🏍 import 순서
 
-##### FRONTEND
+##### 🔗 FRONTEND
+
 ```
-리액트
-리코일 등 라이브러리
-컴포넌트
-상태
-스타일
+1. 리액트 관련 import
+2. 리코일 등 라이브러리에 관한 import
+3. 컴포넌트 관련 import
+4. 상태 관련 import
+5. 스타일 관련 import
 ```
-
-
-
