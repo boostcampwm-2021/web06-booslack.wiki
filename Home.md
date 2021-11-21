@@ -19,6 +19,7 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![Recoil](https://img.shields.io/badge/recoil-%23593d88.svg?style=for-the-badge&logoColor=white)
+![React Query](https://img.shields.io/badge/React_Query-CA4245?style=for-the-badge&logoColor=white)
 
 ### 🔗 Backend
 
