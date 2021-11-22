@@ -13,6 +13,7 @@
 - [1주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [3주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [4주차 회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [회의록](https://github.com/boostcampwm-2021/web06-booslack/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [스프린트](https://github.com/boostcampwm-2021/web06-booslack/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8)
 
