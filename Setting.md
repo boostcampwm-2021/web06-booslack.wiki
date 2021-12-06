@@ -46,7 +46,7 @@
 
 > 2021-11-10 기준 ERD입니다.
 
-![image](https://user-images.githubusercontent.com/42922298/140977155-65089dd3-af1b-46bc-a8e3-fca7da5e6524.png)
+![erd-version3](https://user-images.githubusercontent.com/42922298/144778608-786ca585-6ae4-4979-9e15-447dac3bd156.png)
 
 ## ⚙ API 명세
 
